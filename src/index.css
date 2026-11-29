@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth selection highlight for flashcard/translation capture */
+::selection {
+  background-color: rgba(2, 132, 199, 0.22);
+  color: inherit;
+}
+
+.dark ::selection {
+  background-color: rgba(56, 189, 248, 0.28);
+}
+
+/* Cloze deletion highlight */
+.cloze-blank {
+  display: inline-block;
+  padding: 0 0.45rem;
+  margin: 0 0.15rem;
+  border-radius: 0.25rem;
+  background-color: rgba(2, 132, 199, 0.12);
+  color: #0369a1;
+  font-weight: 600;
+  border-bottom: 2px solid #0284c7;
+}
+
+.dark .cloze-blank {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+  border-bottom-color: #38bdf8;
+}

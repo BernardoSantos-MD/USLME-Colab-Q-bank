@@ -1,0 +1,10 @@
+{
+  "name": "USLME-Colab-Q-bank",
+  "description": "Banco de questões local-first para o USMLE com SQLite WASM, transcrição OCR offline, simulados em blocos, tutor bilíngue com Gemini e flashcards FSRS.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

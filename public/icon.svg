@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F4C81"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="6"/>
+  <!-- Medical Shield / Cross Motif -->
+  <path d="M256 88C194 114 148 122 116 126V252C116 342 176 404 256 432C336 404 396 342 396 252V126C364 122 318 114 256 88Z" fill="#0B3861" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  <!-- USMLE ECG Pulse + Q-Checkmark -->
+  <path d="M148 258H198L222 200L256 322L292 224L314 258H364" stroke="#38BDF8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle Medical Cross Top -->
+  <path d="M256 142V182M236 162H276" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+</svg>
